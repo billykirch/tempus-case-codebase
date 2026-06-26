@@ -1,0 +1,13 @@
+provider_id,provider_name,organization,region,specialty,cancer_focus,annual_patient_volume,est_genomic_eligible_volume,recent_pub_topics,recent_pub_count,market_trigger,current_tempus_customer,historical_orders_12mo
+1841920371,Dr. Alan Reyes,Midwest GI Oncology Group,Great Lakes,Medical Oncology,colorectal,1450,520,KRAS-mutant CRC; cetuximab resistance,4,FDA expanded a KRAS G12C inhibitor label for CRC (Apr 2026) -> companion genomic testing demand,True,210
+1730284651,Dr. Priya Nair,University Gynecologic Cancer Center,Great Lakes,Gynecologic Oncology,ovarian,900,610,HRD and PARP maintenance in ovarian cancer,7,Updated NCCN ovarian guideline (Mar 2026) reinforces HRD testing at diagnosis,True,140
+1622937450,Dr. Marcus Bell,Lakeshore Breast Institute,Great Lakes,Medical Oncology,breast,1200,430,HER2-low breast cancer; ADC therapy selection,5,New TROP2-ADC approval (Feb 2026) for HER2-low breast,False,0
+1559203847,Dr. Wei Chen,Thoracic Oncology Associates,Great Lakes,Medical Oncology,NSCLC,1600,720,EGFR/ALK fusions in advanced NSCLC,6,Two new targeted NSCLC approvals in 2026 require fusion testing,True,95
+1448573920,Dr. Sofia Marin,Metro Hematology & Myeloma Center,Great Lakes,Hematology-Oncology,multiple_myeloma,700,380,Cytogenetic risk stratification in myeloma,3,IMWG risk model update emphasizes molecular cytogenetics,False,0
+1390847562,Dr. James Okafor,Riverbend Pancreatic Program,Great Lakes,Medical Oncology,pancreatic,540,300,FOLFIRINOX response in PDAC,2,PDAC subtyping interest rising post-2026 ASCO data,True,40
+1284756093,Dr. Hannah Schmidt,Great Lakes GU Oncology,Great Lakes,Medical Oncology,urothelial,820,360,Nectin-4 ADC in urothelial carcinoma,4,Nectin-4 ADC label expansion (2026),False,0
+1173849201,Dr. Omar Haddad,Central Cancer Institute,Great Lakes,Pathology,CUP,460,210,Tumor-of-origin classification; CUP workup,3,Payers tightening CUP workup documentation requirements,True,25
+1098273645,Dr. Laura Pinto,Suburban Oncology Partners,Great Lakes,Medical Oncology,general_solid,1350,300,,0,Broadening in-house molecular ordering,False,0
+1987340125,Dr. Kevin Tran,Northgate Cancer Clinic,Great Lakes,Medical Oncology,colorectal,1100,410,DPYD toxicity screening before fluoropyrimidines,3,Safety push: pre-treatment DPYD screening guidance (2026),False,0
+1876452093,Dr. Angela Russo,Bayview Comprehensive Cancer,Great Lakes,Medical Oncology,ovarian,780,340,,0,Expanding liquid-biopsy use,False,0
+1765093418,Dr. David Kim,Prairie Oncology Group,Great Lakes,Medical Oncology,NSCLC,990,300,,1,Tissue-sparing testing interest,False,0

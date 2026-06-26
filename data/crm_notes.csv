@@ -1,0 +1,10 @@
+provider_id,provider_name,last_contact_date,relationship_status,objection_category,objection_note,products_discussed
+1841920371,Dr. Alan Reyes,2026-05-12,warm,turnaround_time,Lost a treatment window with a prior vendor; needs results fast to start targeted therapy.,xT; xF
+1730284651,Dr. Priya Nair,2026-06-01,warm,accuracy_validation,Wants evidence the HRD call is reliable enough to base PARP maintenance decisions on.,HRD; xT
+1622937450,Dr. Marcus Bell,2026-04-20,cold,tissue_requirement,Frustrated by repeat biopsies; many samples come back QNS.,xT; Paige Predict
+1559203847,Dr. Wei Chen,2026-05-28,warm,comprehensiveness,Skeptical a single panel captures all actionable fusions in NSCLC.,xR; xT
+1448573920,Dr. Sofia Marin,2026-03-15,cold,accuracy_validation,Asked whether the assay is truly FISH-equivalent for myeloma cytogenetics.,xH+
+1390847562,Dr. James Okafor,2026-05-05,warm,therapy_selection,Unsure subtyping changes management; wants the FOLFIRINOX-benefit rationale.,PurIST
+1284756093,Dr. Hannah Schmidt,2026-04-30,cold,therapy_selection,Wants to know which test flags Nectin-4 ADC eligibility.,IHC Prediction
+1173849201,Dr. Omar Haddad,2026-06-10,warm,cost_reimbursement,Concerned a CUP panel won't be reimbursed without strong documentation.,Tumor Origin
+1390847562,Dr. James Okafor,2026-02-01,warm,turnaround_time,Earlier note: also flagged slow reporting during chemo planning.,xT
